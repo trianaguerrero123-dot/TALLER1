@@ -62,7 +62,8 @@ proyecto.exe
 
 ### Integrantes
 
-Trabajo individual: Nelson Andres Triana Guerrero.
+Nelson Andres Triana Guerrero cc:1111806014
+Juan Manuel Alzate cc:1111756053
 
 ### Evidencias de compilacion y ejecucion
 
